@@ -1,4 +1,4 @@
-# Sistema informático de activos fijos - Red municipal de salud
+# Sistema informático de activos fijos - Red municipal
 ## Descripción de proyecto
 ### Introducción
 El proyecto se basa en la necesidad que se tiene de digitalizar la información para disponer de ella de manera rápida y efectiva, a diferencia de prácticas pasadas que tenian que guardar la información de manera física con el riesgo de poder dañarla o extraviarla, lo que se soluciona con el presente proyecto.
