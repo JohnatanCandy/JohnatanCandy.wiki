@@ -18,10 +18,33 @@ Para este proyecto se tendrán dos tipos de usuarios que son: administrador y us
 Los casos de uso mostrados a continuación nos ayudan a ver la interacción del sistema con sus actores y las respuestasde ciertos eventos.
 ### Casos de Uso (Usuarios)
 
-<img src="https://user-images.githubusercontent.com/31657526/69676669-9aa6d980-1077-11ea-83b7-12bf24417824.jpg" width="120%"  height="120%" align="center" margin="10px">
+Inicio
 
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/Caso1.JPG" width="90%"  height="90%" align="center" margin="10px">
 
-<img src="https://user-images.githubusercontent.com/31657526/69677056-739cd780-1078-11ea-908f-8b734a691870.jpg" width="50%"  height="50%" align="center" margin="10px">
+Log In
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/Caso2.JPG" width="90%"  height="90%" align="center" margin="10px">
+
+Registro Activo
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/Caso3.jpeg" width="90%"  height="90%" align="center" margin="10px">
+
+Búsqueda Activo
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/Caso4.JPG" width="90%"  height="90%" align="center" margin="10px">
+
+Historial Activos
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/Caso5.JPG" width="90%"  height="90%" align="center" margin="10px">
+
+Editar Activo
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/Caso6.jpeg" width="90%"  height="90%" align="center" margin="10px">
+
+Añadir Cuenta
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/Caso7.jpeg" width="90%"  height="90%" align="center" margin="10px">
 
 ### Casos de Uso (Flujo)
 Administrador
@@ -32,7 +55,34 @@ Usuario Regular
 
 ## Mock-Ups
 ### Introducción
-<img src="https://drive.google.com/open?id=1AFZq6fDTSuLkt_PDL3xstUIbRd6X16-t" width="50%"  height="50%" margin="10px">
+
+Inicio
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/Inicio.png" width="50%"  height="50%" margin="10px">
+
+Log In
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/LogIn.png" width="50%"  height="50%" margin="10px">
+
+Registrar Activo
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/RegistrarAdmin.png" width="50%"  height="50%" margin="10px">
+
+Historial Activos
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/HistorialAdmin.png" width="50%"  height="50%" margin="10px">
+
+Editar Activo
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/EditarAdmin.png" width="50%"  height="50%" margin="10px">
+
+Buscar Activo
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/BuscarAdmin.png" width="50%"  height="50%" margin="10px">
+
+Crear Usuario
+
+<img src="https://github.com/JonhatanCandy/JonhatanCandy/blob/master/imagenes/CrearUsuario.png" width="50%"  height="50%" margin="10px">
 
 ## Arquitectura de Software
 ### Introducción
