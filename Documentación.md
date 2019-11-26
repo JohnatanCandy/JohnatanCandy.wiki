@@ -17,7 +17,6 @@ El objetivo del proyecto es la implementación de un sistema informático web pa
 ## Arquitectura de Software
 ### Introducción
 ### Arquitectura General
-<img src="https://user-images.githubusercontent.com/30187719/69339462-be16f200-0c3b-11ea-9f90-29cfeaaf0109.JPG" margin="10px" width="80%"  height="80%" align="center">
 
 ### Arquitectura Front-End
 ### Arquitectura Back-End
