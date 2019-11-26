@@ -12,8 +12,10 @@ El objetivo del proyecto es la implementación de un sistema informático web pa
 
 
 ### Usuarios
+Para este proyecto se tendrán dos tipos de usuarios que son: administrador y usuario regular, la unica diferencia entre ambos es que el administrador puede añadir usuarios nuevos y el usuario regular no.
 ## Casos de Uso
 ### Introducción
+Los casos de uso mostrados a continuación nos ayudan a ver la interacción del sistema con sus actores y las respuestasde ciertos eventos.
 ### Casos de Uso (Usuarios)
 ### Casos de Uso (Flujo)
 ## Mock-Ups
@@ -21,6 +23,8 @@ El objetivo del proyecto es la implementación de un sistema informático web pa
 ## Arquitectura de Software
 ### Introducción
 ### Arquitectura General
+
+<img src="https://user-images.githubusercontent.com/30187719/69504228-48d74580-0ef7-11ea-9a1c-11fa7066ccd5.JPG" width="60%"  height="60%" align="center" margin="10px">
 
 ### Arquitectura Front-End
 ### Arquitectura Back-End
