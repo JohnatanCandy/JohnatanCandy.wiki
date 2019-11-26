@@ -42,6 +42,7 @@ Usuario Regular
 
 
 ### Arquitectura Front-End
+
 ### Arquitectura Back-End
 
 ## Scrum
