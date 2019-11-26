@@ -17,6 +17,9 @@ Para este proyecto se tendrán dos tipos de usuarios que son: administrador y us
 ### Introducción
 Los casos de uso mostrados a continuación nos ayudan a ver la interacción del sistema con sus actores y las respuestasde ciertos eventos.
 ### Casos de Uso (Usuarios)
+
+
+
 ### Casos de Uso (Flujo)
 ## Mock-Ups
 ### Introducción
