@@ -90,7 +90,7 @@ Crear Usuario
 Los diagramas de arquitectura nos ayudarán a desarrollar una aplicacción web interactiva, conocer el funcionamiento de ella y la estructura a desarrollar.
 ### Arquitectura General
 
-<img src="https://user-images.githubusercontent.com/30187719/69504228-48d74580-0ef7-11ea-9a1c-11fa7066ccd5.JPG" width="60%"  height="60%" align="center" margin="10px">
+<img src="https://user-images.githubusercontent.com/30187719/69504228-48d74580-0ef7-11ea-9a1c-11fa7066ccd5.JPG" width="90%"  height="90%" align="center" margin="10px">
 
 
 ### Arquitectura Front-End
@@ -110,4 +110,31 @@ Tecnologías:
 
 ## Scrum
 ### Sprint 1
+Tareas Completadas
+
+- Buscar proyecto en Sicoes
+- Agregar Wiki con objetivos del Proyecto
+- Definir Requerimientos Funcionales y No Funcionales
+- Definir Tecnologias de Back-End
+- Definir Tecnologias de Front-End
+- Diseñar Arquitectura del Proyecto
+- Definir la estructura de la base de datos
+- Definir herramienta para diagramar arquitectura se usará
+- Diagrama Back-End
+- Diagrama Front-End
+- Definir tipos de Usuario
+- Definir Herramienta para realizar Mock-Ups
+- Diseñar Mock-Ups
+- Realizar Mock-Ups
+- Realizar Casoso de Uso(Usuarios)
+- Realizar Casos de Uso(Flujo)
+- Crear repositorio para versionar código
+
 ### Sprint 2
+Tareas Arrastradas
+
+- Realizar Historias de Usuario
+
+Tareas Completadas
+
+- Realizar el documento Wiki
