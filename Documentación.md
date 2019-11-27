@@ -96,6 +96,10 @@ Los diagramas de arquitectura nos ayudarán a desarrollar una aplicacción web i
 ### Arquitectura Front-End
 
 ### Arquitectura Back-End
+Tecnologias
+* Javascript
+* NodeJS
+<img src="https://user-images.githubusercontent.com/30187719/69720081-3d973c00-10e8-11ea-82f7-62720f8adc94.png" width="60%"  height="60%" align="center" margin="10px">
 
 ## Scrum
 ### Sprint 1
