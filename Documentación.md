@@ -55,6 +55,7 @@ Usuario Regular
 
 ## Mock-Ups
 ### Introducción
+Los mockups proveen una primera vista a la aplicación, dan una idea general del funcionamiento y el flujo de esta, además ayudan al desarrollo y sincronizan al equipo de desarrollo.
 
 Inicio
 
@@ -86,6 +87,7 @@ Crear Usuario
 
 ## Arquitectura de Software
 ### Introducción
+Los diagramas de arquitectura nos ayudarán a desarrollar una aplicacción web interactiva, conocer el funcionamiento de ella y la estructura a desarrollar.
 ### Arquitectura General
 
 <img src="https://user-images.githubusercontent.com/30187719/69504228-48d74580-0ef7-11ea-9a1c-11fa7066ccd5.JPG" width="60%"  height="60%" align="center" margin="10px">
