@@ -100,7 +100,7 @@ Tecnologías:
 * CSS
 * Bootstrap
 
-<img src="https://user-images.githubusercontent.com/30187719/69720081-3d973c00-10e8-11ea-82f7-62720f8adc94.png" width="60%"  height="60%" align="center" margin="10px">
+<img src="https://user-images.githubusercontent.com/30187719/69720360-cf06ae00-10e8-11ea-9061-4f005616e000.png" width="60%"  height="60%" align="center" margin="10px">
 
 ### Arquitectura Back-End
 Tecnologías:
