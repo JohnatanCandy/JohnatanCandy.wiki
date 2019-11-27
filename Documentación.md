@@ -8,7 +8,7 @@ El objetivo del proyecto es la implementación de un sistema informático web pa
 
 ### Requerimientos Generales
 
-<img src="https://user-images.githubusercontent.com/31657526/69631882-c2208680-1024-11ea-803d-3a3c3d3d0ba0.JPG" width="60%"  height="60%" align="center" margin="10px">
+<img src="https://user-images.githubusercontent.com/31657526/69631882-c2208680-1024-11ea-803d-3a3c3d3d0ba0.JPG" width="90%"  height="90%" align="center" margin="10px">
 
 
 ### Usuarios
