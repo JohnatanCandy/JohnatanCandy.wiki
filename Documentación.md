@@ -106,7 +106,7 @@ Tecnologías:
 Tecnologías:
 * Javascript
 * NodeJS
-<img src="https://user-images.githubusercontent.com/30187719/69720551-46d4d880-10e9-11ea-94af-f9662966f5c9.jpg" width="60%"  height="60%" align="center" margin="10px">
+<img src="https://user-images.githubusercontent.com/30187719/69720709-9d421700-10e9-11ea-8dc2-1bfd1827a6bb.jpg" width="60%"  height="60%" align="center" margin="10px">
 
 ## Scrum
 ### Sprint 1
